@@ -5,10 +5,10 @@ description: Read and manage the signed-in user's private Manafolio holdings wit
 
 # Private Manafolio with The Expected Value
 
-Manafolio requires eligible membership and separate `manafolio:read` consent;
-`manafolio:write` additionally allows direct changes. Protected calls prompt
-Claude's Connect flow when access or additional scopes are needed. Existing
-pricing-only grants do not gain portfolio access from an install or refresh.
+Manafolio requires eligible membership and separate `manafolio:read` consent.
+Direct changes also require `manafolio:write`. Protected calls prompt Claude's
+Connect flow when additional permissions are needed. Adding or refreshing
+the plugin leaves existing pricing-only permissions unchanged.
 Never request, display or store personal keys, tokens or passwords in chat.
 
 1. Use `manafolio_summary` and paginated `manafolio_holdings` for the signed-in
