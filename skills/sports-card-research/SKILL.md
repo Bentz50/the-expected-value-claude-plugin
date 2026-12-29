@@ -38,3 +38,7 @@ response has `synthetic: true`, label every reported identity, value and date as
 fictional review data. Use the fictional Jordan Example printing for review.
 Never present these examples as real prices or substitute them for a requested
 real player. A review account cannot access real sports data.
+
+Run reads one at a time. On HTTP 429, honor `Retry-After` or pause briefly
+if no delay is given. Retry only the failed read once. If it still fails,
+keep the successful results and identify the missing coverage.
